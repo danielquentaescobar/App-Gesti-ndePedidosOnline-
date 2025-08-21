@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "6126192394",
+    "project_id": "tienda-online-47643",
+    "storage_bucket": "tienda-online-47643.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:6126192394:android:9b8d8f3a8d98221b9c5cf3",
+        "android_client_info": {
+          "package_name": "com.example.tienda_online"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAUCBy1--bKNaMgiekfJLZ6koYUgDJiTk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
