@@ -64,7 +64,7 @@ flutter doctor
 ### 📥 Clonar el Repositorio
 
 ```bash
-git clone https://github.com/tu-usuario/tienda_online.git
+git clone https://github.com/tu-usuario/tienda_online.git](https://github.com/danielquentaescobar/App-Gesti-ndePedidosOnline-
 cd tienda_online
 ```
 
